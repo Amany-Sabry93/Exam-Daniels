@@ -1,0 +1,56 @@
+                                        /* Media query */
+
+                                      /* Break Points */
+
+ /*XS===> Hint: Smart Watches   */
+@media all  and  (width<640px){
+  /* home */
+  .home-content h1{
+    font-size: 30px;
+  }
+  .home-icons div{
+    font-size: 14px;
+  }
+
+
+}
+
+ /* sm===> Hint: Smart Phones */
+
+@media all  and ( 640px <= width < 768px){
+
+
+}
+
+
+
+ /* md===> Hint: Tablets */
+ @media all  and  (  768px <= width < 1024px) {
+
+
+ }
+
+
+
+ /* lg===> Hint: Laptops */
+ @media all  and  (  1024px <= width < 1280px){
+
+
+ }
+
+ /* xl===> Hint: Big Laptops */
+
+ @media  all  and  (  1280px <= width < 1536px){
+
+
+ }
+
+ /*xxl===> Hint:Samrt TV  */
+ 
+ @media  all  and  (  1530px <= width ){
+
+    
+ }
+
+
+                                    
